@@ -1,36 +1,116 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Muhammad Ameer Hamza - Portfolio
 
-## Getting Started
+A professional portfolio website showcasing the work and skills of Muhammad Ameer Hamza, a Flutter Mobile Application Developer.
 
-First, run the development server:
+## 🚀 Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- **Modern Design**: Built with Next.js 14 and TailwindCSS for a responsive, professional appearance
+- **Component-Based**: Modular architecture using shadcn/ui components
+- **Optimized Performance**: Fast loading with Next.js App Router and optimized assets
+- **Mobile-First**: Fully responsive design that works seamlessly on all devices
+- **SEO Friendly**: Optimized meta tags and semantic HTML for search engines
+
+## 🛠️ Technologies Used
+
+- **Framework**: Next.js 14 (App Router)
+- **Styling**: TailwindCSS
+- **UI Components**: shadcn/ui (Radix UI)
+- **Icons**: Lucide React
+- **TypeScript**: Type-safe development
+- **Deployment**: Vercel-ready
+
+## 📁 Project Structure
+
+```
+ameer-hamza-portfolio/
+├── src/
+│   ├── app/
+│   │   ├── globals.css
+│   │   ├── layout.tsx
+│   │   └── page.tsx
+│   ├── components/
+│   │   ├── ui/           # shadcn/ui components
+│   │   ├── hero.tsx      # Hero section
+│   │   ├── experience.tsx # Work experience timeline
+│   │   ├── skills.tsx    # Technical skills showcase
+│   │   ├── projects.tsx  # Projects portfolio
+│   │   ├── contact.tsx   # Contact information
+│   │   └── footer.tsx    # Footer component
+│   └── lib/
+│       └── utils.ts      # Utility functions
+├── public/               # Static assets
+├── components.json       # shadcn/ui configuration
+└── README.md
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Getting Started
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+2. **Run the development server**
+   ```bash
+   npm run dev
+   ```
 
-## Learn More
+3. **Open your browser**
+   Navigate to [http://localhost:3000](http://localhost:3000)
 
-To learn more about Next.js, take a look at the following resources:
+## 📱 Sections
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Hero**: Professional introduction with contact information
+- **Experience**: Work history timeline with achievements
+- **Skills**: Technical skills organized by categories
+- **Projects**: Featured projects with Play Store links
+- **Contact**: Contact information and professional network
+- **Footer**: Quick links and additional information
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🎨 Customization
 
-## Deploy on Vercel
+### Updating Personal Information
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Edit the following files to update your portfolio:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `src/components/hero.tsx` - Update name, title, and contact info
+- `src/components/experience.tsx` - Modify work experience
+- `src/components/skills.tsx` - Update technical skills
+- `src/components/projects.tsx` - Add or modify projects
+- `src/components/contact.tsx` - Update contact details
+- `src/app/layout.tsx` - Update metadata (title, description)
+
+### Adding New Projects
+
+1. Open `src/components/projects.tsx`
+2. Add a new project object to the `projects` array
+3. Include title, status, description, tech stack, and links
+
+## 🚀 Deployment
+
+### Vercel (Recommended)
+
+1. Push your code to GitHub
+2. Connect your repository to [Vercel](https://vercel.com)
+3. Vercel will automatically build and deploy your site
+
+### Manual Deployment
+
+```bash
+# Build the project
+npm run build
+
+# Start the production server
+npm start
+```
+
+## 📞 Contact
+
+- **Email**: hmayo957@gmail.com
+- **Phone**: +923038427799
+- **LinkedIn**: [linkedin.com/in/muhammad-ameer-hamza-55b211279](https://linkedin.com/in/muhammad-ameer-hamza-55b211279)
+- **Location**: Lahore, Pakistan
+
+---
+
+Built with ❤️ using Next.js and TailwindCSS
